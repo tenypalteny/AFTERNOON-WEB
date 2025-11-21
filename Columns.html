@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" type="text/css" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style type="text/css">
+        .column{
+            background-color: #ffffff;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            font-size: 18px;
+            line-height: 1.6;
+        }
+        .grid-container{
+            display: grid;
+            grid-template-columns: repeat(3,1fr);
+        }
+        #nyagoa{
+            background-color: black;
+            color: #ffffff;
+            border-radius: 10px;
+        }
+        #mal{
+            background-color: green;
+            color: yellow;
+            border-radius: 10px;
+        }
+        #teny{
+            background-color: grey;
+            color: blue;
+            border-radius: 10px;
+        }
+        .footer-container{
+            max-width: 1200px;
+            margin: auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            padding: 0 20px;
+        }
+        .footer-column{
+            flex: 1 1 250pxs;
+            margin: 20px;
+        }
+        .footer-column{
+            margin-bottom: 20px;
+            font-size: 20px;
+            color: red;
+        }
+        .footer-column ul{
+            list-style: none;
+            padding: 0;
+        }
+        .footer-column ul li a{
+            color: #bbb;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .footer-column ul li a:hover{
+            color: #ffff;
+        }
+        footer{
+            background-color: #222;
+            color: #f0f0f0;
+            padding: 40px;
+        }
+        .footer-social a{
+            margin-right: 15px;
+            color: #bbb;
+            font-size: 20px;
+            transition: color 0.3s;
+        }
+        .footer-social a:hover{
+            color: #093efd;
+            background-color: yellow;
+            border-radius: 20px;
+        }
+    </style>
+</head>
+<body>
+<h1 style="text-align: center;">WELCOME TO MY WEBSITE 2025.</h1>
+<div class="grid-container">
+    <div class="column">
+        <h2 id="nyagoa">Education Programs</h2>
+        <p>Our education program empowers learners with accessible, engaging, and practical knowledge designed to support growth at every stage. Through a blend of interactive lessons, real-world projects, and personalized guidance, participants develop critical thinking, creativity, and confidence. The curriculum adapts to diverse learning styles, ensuring that each student progresses at a comfortable pace. Experienced instructors provide continuous support while cultivating a positive, inclusive learning environment. Whether preparing for new career opportunities, strengthening academic foundations, or exploring personal interests, this program offers the tools needed for meaningful success. Join us to unlock potential and achieve lifelong goals for continued personal and professional.</p>
+    </div>
+    <div class="column">
+        <h2 id="mal">Healthcare Programs</h2>
+        <p>Our healthcare program is designed to promote wellness, prevention, and compassionate support for individuals and communities. Through comprehensive services, participants gain access to essential health education, personalized care plans, and evidence-based practices that encourage healthier lifestyles. Skilled professionals guide each person with empathy, ensuring that physical, mental, and emotional needs are addressed. The program emphasizes early intervention, disease prevention, and ongoing monitoring to maintain long-term well-being. With a focus on inclusivity and accessibility, we strive to eliminate barriers to quality care. By empowering individuals with knowledge and support, our healthcare program helps create healthier, stronger, and more resilient communities.</p>
+    </div>
+    <div class="column">
+        <h2 id="teny">Enviromental Programs</h2>
+        <p>Our environmental program is dedicated to protecting natural resources, encouraging sustainable habits, and inspiring communities to take meaningful action. Through hands-on activities, educational workshops, and community initiatives, participants learn about conservation, climate awareness, and responsible resource management. The program focuses on reducing waste, preserving biodiversity, and promoting renewable energy solutions. Guided by experienced environmental educators, individuals gain practical skills to make eco-friendly choices in daily life. We emphasize collaboration, empowering participants to work together on projects that positively impact local ecosystems. By fostering awareness and stewardship, our environmental program supports a cleaner, healthier planet for present and future generations.</p>
+    </div>
+    <h2>Our Programs are free and available to everyone that is looking for skills </h2>
+    <footer>
+        <div  class="footer-container">
+            <div class="footer-column">
+            <h3>About Us</h3>
+            <ul>
+                <li><a href="#">Who we are</a></li>
+                <li><a href="#">Our work</a></li>
+                <li><a href="#">Impact</a></li>
+                <li><a href="#">Volunteer with us</a></li>
+                <li><a href="#">Donate</a></li>
+            </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Quick links</h3>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Program</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">News</a></li>
+                    <li><a href="#">Our Policy</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Follow us here</h3>
+                <div class="footer-social">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-x"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-tiktok"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</div>
+</body>
+</html>
